@@ -1,22 +1,36 @@
 __Introduction__
 
-SDDM is a new lightweight display manager for X11 aiming to be fast, simple and beatiful. 
+SDDM is a new lightweight display manager for X11 aiming to be fast, simple and beatiful.
 
 One of the distinctive features of SDDM is the ability to use QML for user interface creation. QML is a JavaScript-based, declarative language for designing user interface–centric applications. It is designed to provide highly customizable user interfaces with fluid animations. It supports images, gradients, color/size/opacity/property animations, hardware acceleration and lots of other stuff needed to create beatiful interfaces by today's standards.
 
-SDDM's code base is tiny: under 1000 lines of code.
+SDDM has a small, simple and hackable codebase.
 
 __Dependencies__
 
 SDDM depends on PAM for authorization. SDDM uses a PAM service named "sddm" to authorize user. PAM services are created using simple config files installed into PAM config directory (e.g /etc/pam.d). A sample service file named "sddm.pam" is provided. You should copy this file into your PAM config directory and rename it to "sddm". Since the authorization procedure and available PAM modules may change depending on your distribution or your setup, we strongly advise reviewing this service file to see if it fits your needs.
 
-SDDM depends on Xlib for communicating to the X server. Also we depend on Qt4 for loading the user interface and event loop management, apart from other things.
+SDDM depends on Xlib for communicating to the X server. Also we depend on Qt for loading the user interface and event loop management, apart from other things.
+
+__Compilation__
+
+SDDM uses CMake for compile configuration. Typical compilation procedure for a cmake-based project is:
+
+`mkdir build && cd build && cmake .. && make`
+
+SDDM by default compiles for Qt4 but supports compiling for Qt5 too. If you want to use Qt5, USE_QT5 arguments must be given to cmake:
+
+`mkdir build && cd build && cmake .. -DUSE_QT5=true && make`
+
+Qt4 and Qt5 based themes are incompatible. SDDM chooses correct theme on installation.
 
 __Configuration__
 
 SDDM configuration is done using a simple ini-style text file. Config file usually resides in /etc/sddm.conf. Location of the config file can be changed when compiling the project. You can use a different configuration file at runtime using the "-c" parameter.
 
 `sddm -c /etc/sddm-alternative.conf`
+
+Configuration file is self documented. See the comments in the file for available options.
 
 __Themes__
 
@@ -62,6 +76,20 @@ __Licensing__
 
 Source code of SDDM is licensed under GNU GPL version 2 or later (at your opinion). Scripts and configuration files are public domain. QML files are MIT licensed and images are CC BY 3.0.
 
+__Resources__
+
+Git Repository:
+    https://github.com/sddm/sddm
+
+Mailing List:
+    https://groups.google.com/group/sde-devel
+
+Bug Reports:
+    https://github.com/sddm/sddm/issues
+
+Wiki:
+    https://github.com/sddm/sddm/wiki
+
 __Screenshots__
 
-![sample screenshot](http://s14.postimage.org/kkm44obf5/sddm1.png)
+![sample screenshot](https://raw.github.com/sddm/sddm/master/themes/Maldives/screenshot.jpg)
