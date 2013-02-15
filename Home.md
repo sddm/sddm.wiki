@@ -16,13 +16,11 @@ __Compilation__
 
 SDDM uses CMake for compile configuration. Typical compilation procedure for a cmake-based project is:
 
-`mkdir build && cd build && cmake .. && make`
+`mkdir build && cd build && cmake .. -DCMAKE_INSTALL_PREFIX=/usr && make`
 
-SDDM by default compiles for Qt4 but supports compiling for Qt5 too. If you want to use Qt5, USE_QT5 arguments must be given to cmake:
+SDDM can be compiled with Qt4 or Qt5. Default is Qt4. But setting USE_QT5 flag you can compile with Qt5.
 
-`mkdir build && cd build && cmake .. -DUSE_QT5=true && make`
-
-Qt4 and Qt5 based themes are incompatible. SDDM chooses correct theme on installation.
+`mkdir build && cd build && cmake .. -DCMAKE_INSTALL_PREFIX=/usr -DUSE_QT5=true && make`
 
 __Configuration__
 
@@ -34,11 +32,11 @@ Configuration file is self documented. See the comments in the file for availabl
 
 __Themes__
 
-SDDM themes are a collection of qml files and needed resources residing in a directory. There is almost no restrictions internal structure or layout of the files. But the main qml file for the theme must have the name "Main.qml".
+SDDM themes are a collection of qml files and needed resources residing in a directory. There is almost no restrictions internal structure or layout of the files. But every theme must have a _metadata.desktop_ file in the theme directory. This file contains the metadata of the theme, e.g authors, entry point etc.
 
-There are several functions provided by SDDM to the theme to enable authorization/shutdown/reboot. These functions are available to the theme through a context property named _sessionManager_. Session manager provides following:
+__Session Manager__
 
-__Properties__
+This class contains several functions useful for the themes and can be accessed through a context property named _sessionManager_ within the themes. 
 
 __hostName__: Host name of the computer SDDM running on. You can use this property, for example for a welcome message.
 
@@ -47,10 +45,6 @@ __hostName__: Host name of the computer SDDM running on. You can use this proper
 __lastUser__: This property holds the last user successfully logged into the system through SDDM. You can use this, for example to preselect a user from a list or put into the user name field as default.
 
 ` TextBox {  id: name; text: sessionManager.lastUser }`
-
-__sessions__: This property is list of strings corresponding to the names of the desktop xsessions available in the system. This session list comes from the desktop files installed into the xsessions directory (e.g /usr/share/xsessions). The desktop files are generally installed along with a desktop environment like KDE or XFCE. You can use this property to show a user a list of available sessions to select from.
-
-__lastSession__: Similar to the __lastUser__, this property holds _position_ of the last session used, in the __sessions__ list. This property can have a value of _0_ to _sessions.size - 1_.
 
 __Functions__
 
@@ -65,6 +59,16 @@ __Signals__
 __fail__: This signal is emitted when authentication fails. Can be used to show an error message.
 
 __success__: This signal is emitted when authentication succeeds.
+
+__Session Model__
+
+This class is a list model containing available x-sessions on the system. Session list is created using the desktop files installed into the xsessions directory (e.g /usr/share/xsessions). The desktop files are generally installed along with a desktop environment like KDE or XFCE.
+
+Session model with QML views directly. This class also contains index of the last session used through property _lastIndex_.
+
+__User Model__
+
+This class is a list model containing available users on the system. User list is created by parsing the /etc/passwd file. Like __session model__ this model also can be used with QML views directly.
 
 __Testing__
 
@@ -92,4 +96,4 @@ Wiki:
 
 __Screenshots__
 
-![sample screenshot](https://raw.github.com/sddm/sddm/master/themes/Maldives/screenshot.jpg)
+![sample screenshot](https://raw.github.com/sddm/sddm-themes/master/Maui/screenshot.jpg)
