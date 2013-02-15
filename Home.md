@@ -64,7 +64,7 @@ Session model with QML views directly. This class also contains index of the las
 
 __USER MODEL__
 
-This class is a list model containing available users on the system. User list is created by parsing the /etc/passwd file. Like __session model__ this model also can be used with QML views directly.
+This class is a list model containing available users on the system. User list is created by parsing the /etc/passwd file. Like session model this model also can be used with QML views directly.
 
 __TESTING__
 
