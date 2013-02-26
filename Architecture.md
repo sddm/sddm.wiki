@@ -15,7 +15,7 @@ Below are the responsibilities of the daemon.
 ## Seat management
 From [freedesktop](http://www.freedesktop.org/wiki/Software/systemd/multiseat):
 
-  > A seat consists of all hardware devices assigned to a specific workplace. It consists of at least one graphics device, and usually also includes keyboard, mouse. It can also include video cameras, sound cards and more.
+  > A seat consists of all hardware devices assigned to a specific workplace. It consists of at least one graphics device, and usually also includes keyboard, mouse.
 
   Setting up and tearing down seats as they come and go. Managing display managers or session compositors on the seats. This feature depends on systemd login manager interface and can be seperately turned on and off. When this interface is not available we can fall back to regular single seat mode. This feature doesn't have to be existing from start, can be added in the feature.
 
