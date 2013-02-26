@@ -15,6 +15,7 @@ Wayland system compositor support
 Wayland session compositor support
 
 ## 1.0
+* Implement systemd apis for locking/session management etc.
 * Make systemd, wayland and qt5 required
 * Remove support for x11 based display management
 * Remove support for qt4
