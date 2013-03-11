@@ -6,6 +6,6 @@ SDDM is extremely themeable. We put no restrictions on the user interface design
 
 Please see the documents inside the docs folder and [our wiki](https://github.com/sddm/sddm/wiki) for further information.
 
-[Click to see in action.](https://www.youtube.com/watch?v=dJ28mrOeuNA)
-
 ![sample screenshot](https://raw.github.com/sddm/sddm/master/data/themes/maui/maui.jpg)
+
+[Click to see in action.](https://www.youtube.com/watch?v=dJ28mrOeuNA)
