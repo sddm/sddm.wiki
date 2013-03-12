@@ -1,20 +1,20 @@
 ## 0.1.0
-Initial release.
+* Initial release.
 
 ## 0.2.0
-Translations support
+* Translations support
 
 ## 0.3.0
-Keyboard layout support
+* Keyboard layout support
 
 ## 0.4.0
-On screen keyboard
+* On screen keyboard
 
 ## 0.5.0
-Multi-seat support through systemd login manager
+* Multi-seat support through systemd login manager
 
 ## 0.6.0
-Wayland system compositor support
+* Wayland system compositor support
 
 ## 1.0
 * Implement systemd apis for locking/session management etc.
