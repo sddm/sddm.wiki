@@ -1,4 +1,5 @@
-* Fix logout-login bug
+* Fix logout-login bug -> caused systemd-198, doesn't exist in systemd-197
+
 * KDE startup bug in test mode
 
 * Pick up qt5 when available, fallback to qt4 gracefully
@@ -7,3 +8,11 @@
 * X RandR based display management
 * Theme customization
 * A barebones theme
+
+* User filtering
+  * minimumUid
+  * maximumUid
+  * hideUsers=nobody nobody4 noaccess
+  * hideShells=/bin/false /usr/sbin/nologin
+
+* Accounts Service
