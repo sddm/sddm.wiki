@@ -15,10 +15,3 @@
 
 ## 1.0.0
 * Wayland system compositor support
-
-## 2.0.0 - Far future
-* Implement systemd apis for locking/session management etc.
-* Make systemd, wayland and qt5 required
-* Remove support for qt4
-* Remove support for x11 based display management
-* Remove support for upower based power management
