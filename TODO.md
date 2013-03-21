@@ -104,5 +104,3 @@
 - .dmrc files with default session? I assume you're saving it somewhere but not in the 'correct' place.
 
 - Suspend on lid close. Not needed for SystemD but for everyone else it's really useful. 
-
-- Add conflicts('sddm') to sddm-git
