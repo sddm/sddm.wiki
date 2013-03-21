@@ -1,33 +1,108 @@
-    - Missing
-    * Working in progress
-    + Done
+- Missing
+* Working in progress
++ Done
 
-    * User filtering
-      + minimumUid
-      + maximumUid
-      * hideUsers=nobody nobody4 noaccess 
-      * hideShells=/bin/false /usr/sbin/nologin
-    - Accounts Service
-    - LDAP
-    - Guest support
-    + Auto login
-    - User switching
-    - org.freedesktop.DisplayManager
+* User filtering
+    + minimumUid
+    + maximumUid
+    * hideUsers=nobody nobody4 noaccess 
+    * hideShells=/bin/false /usr/sbin/nologin
+- Find an emtpy display automatically
 
-    + Power management
+- Find an empty virtual terminal automatically
 
-    - XDMCP
-    - Remote vnc/rdp
-    - On screen keyboard
-    - HW/biometrics integration
+- Translations...
+  Themes use qsTr() for translatable strings, provides translations in .qm format, in a folder pointed by a Translations entry, translations are in locale format e.g tr_TR.qm for turkish
+  We need to provide a way to trigger text reload when locale changes
+  
+- Make PAM optional needed for slackware users and find out how did they manage to have so little memory footprint (the screenshot showed around 200KB \o/)
+  Use /etc/passwd, /etc/shadow to authenticate the user
 
-* Fix logout-login bug -> caused systemd-198, doesn't exist in systemd-197
+- Get rid of qPrintable, implement something that doesnt leak
 
-* KDE startup bug in test mode
+- Make power management backend selection a runtime choice (can look into razor-qt, needs to find which dbus namesapce is available)
 
-* Pick up qt5 when available, fallback to qt4 gracefully
-* Translatable messages (%host, %domainname?)
-* Qt5 test mode (test xnest, xepyhr doesn't support glx)
-* X RandR based display management
-* Theme customization
-* A barebones theme
+- Integrate accounts service, fix/workaround bugs in it, should be enabled for qt5 only. we can use plfiorini's qt addon.
+
+- Instead of waitForFinished use finished signal in Authenticator
+
+- Implement org.freedesktop.DisplayManager (depends on Dbus)
+
+- Implement fast user switching
+
+- Think about using plasma package format for themes, brings GHNS, consistency etc. also investigate qmlbundle format for ideas
+
+- Implement theme.conf.user overriding.
+
+- Seperate some classes into a lib (Configuration, {User/Screen/Session/Theme}Models, Messages, etc) with public headers. Make ServerPath, XauthPath, AuthDir etc. compile time options in Constants.h.in.
+
+- Investigate how to run QtQuick2 in xephyr
+
+- Add support for .dmrc files, we need to find/create documentation to properly implement this, we can compile all the info we found under a wiki page
+
+- Check for which environments variables should be set and how. There is not much documentation about this. we probably need to read kdm/lightdm source code to find out.
+
+- Greeter becomes a zombie process  after login
+
+- Login animation/transition
+
+- Convert the bug entry for ubuntu to a wiki entry
+
+- Suspend on lid close, should be enabled when upower is enabled, based on the corresponding Dbus signal
+
+? Bodega server integration, there seems to be some work on plasma integration
+
+- Maui theme needs a better top panel, icons are not pretty either (a mockup with nice power buttons. http://2.bp.blogspot.com/-Vg8r4E0SWdA/USqdeYRhs6I/AAAAAAAACNI/b_UauHZ-KdM/s1600/more-users-test-sys-buttons-active-logo.png)
+
+? Theme ideas, add ideas and/or 
+
+? Use a custom settings class, because current one looses comments. OTOH, don't want to re-invent the wheel
+
+- Wayland system compositor support
+
+- XDMCP support
+
+- Remote VNC/RDP support
+
+- Fingerprint reader hardware support (probably with custom pam stacks)
+
+? Need to register greeter session seperately
+
+- Guest login support. User is created on the fly with a home directory in /var/??? somewhere. Everything removed afterwards
+
+- On screen keyboard using preferably maliit (how does it work? how do we set which interface to use)
+
+- LDAP support
+
+- Automatic multi-seat support (integrated with systemd, should be optional)
+
+- Default to QT5 build when available, fallback to Qt4 (may want to force Qt4 through a cmake flag)
+
+- Plasma theming, probably can be done on the theme/qml level
+
+- Always go through the PAM, Comments we got from d_ed on mail:
+  Checking gid's isn't a robust solution.
+  Imagine a PAM setup  that starts with "auth sufficient pam_usb.so ", 
+  i.e "if I have a special signed USB key" don't prompt me for the password." then in my greeter I want to know that.
+
+  Also if your autologin user doesn't go through pam (and in particular "@include common-session") you'll have problems.
+  pam_umask, man_winbind, pam_xdg_support, pam_ck_connector and possibly pam_gnome_keyring  won't get run.
+
+  Some of these are quite important.
+  
+  That's why the LightDM code goes through PAM all the time including for checking the nopasswdlogin group.
+
+- Session hooks (scripts to run pre-x, post-x,pre-session,post-session, logout ). Essential in corporate deployment (apparently)
+
+- PAM support for more than login(username, password). Mimicing the whole PAM conversation to/from the greeter makes writing themes a lot more difficult, but it needs doing if you have multiple password prompts. Passive prompts (fingerprint etc) are more difficult. 
+  Branch (to be merged) of LightDM-KDE shows a login button rather than a password prompt if the user is in the nopasswd group / doesn't need a password. LightDM supports starting a PAM conversation, and aborting straight away so you can see what prompts are needed. 
+
+- You're missing setting some envs. If you don't set GDMSESSION (for example) you break gnome. Yes it's entirely their fault, but it's still becomes our problem. DESKTOP_SESSION too.
+
+- AccountsService support. You need the fallback though. In theory this means you don't need the minimumUID and such as you can query accounts service to find out if it's a system account. Based on LightDM bug reports, you still need to filtering in a config file, because some setups are weird.
+ 
+- .dmrc files with default session? I assume you're saving it somewhere but not in the 'correct' place.
+
+- Suspend on lid close. Not needed for SystemD but for everyone else it's really useful. 
+
+- Add conflicts('sddm') to sddm-git
