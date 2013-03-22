@@ -1,8 +1,9 @@
-* User filtering
-    *  minimumUid
-    *  maximumUid
-    * hideUsers=nobody nobody4 noaccess 
-    * hideShells=/bin/false /usr/sbin/nologin
+* ~~User filtering~~
+    * ~~MinimumUid~~
+    * ~~MaximumUid~~
+    * ~~HideUsers~~
+    * ~~HideShells~~
+
 * Find an emtpy display automatically
 
 * Find an empty virtual terminal automatically
@@ -20,7 +21,7 @@
 
 * Integrate accounts service, fix/workaround bugs in it, should be enabled for qt5 only. we can use plfiorini's qt addon.
 
-* Instead of waitForFinished use finished signal in Authenticator
+* ~~Instead of waitForFinished use finished signal in Authenticator~~
 
 * Implement org.freedesktop.DisplayManager (depends on Dbus)
 
@@ -38,7 +39,7 @@
 
 * Check for which environments variables should be set and how. There is not much documentation about this. we probably need to read kdm/lightdm source code to find out.
 
-* Greeter becomes a zombie process  after login
+* ~~Greeter becomes a zombie process  after login~~
 
 * Login animation/transition
 
