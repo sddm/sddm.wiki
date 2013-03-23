@@ -4,9 +4,17 @@
     * ~~HideUsers~~
     * ~~HideShells~~
 
-* Find an emtpy display automatically
+* ~~Instead of waitForFinished use finished signal in Authenticator~~
 
-* Find an empty virtual terminal automatically
+* ~~Greeter becomes a zombie process  after login~~
+
+* ~~Find an unused display automatically~~
+
+* ~~Find an unused virtual terminal automatically~~
+
+* Implement org.freedesktop.DisplayManager (depends on Dbus)
+
+* Implement fast user switching
 
 * Translations...
   Themes use qsTr() for translatable strings, provides translations in .qm format, in a folder pointed by a Translations entry, translations are in locale format e.g tr_TR.qm for turkish
@@ -21,12 +29,6 @@
 
 * Integrate accounts service, fix/workaround bugs in it, should be enabled for qt5 only. we can use plfiorini's qt addon.
 
-* ~~Instead of waitForFinished use finished signal in Authenticator~~
-
-* Implement org.freedesktop.DisplayManager (depends on Dbus)
-
-* Implement fast user switching
-
 * Think about using plasma package format for themes, brings GHNS, consistency etc. also investigate qmlbundle format for ideas
 
 * Implement theme.conf.user overriding.
@@ -38,8 +40,6 @@
 * Add support for .dmrc files, we need to find/create documentation to properly implement this, we can compile all the info we found under a wiki page
 
 * Check for which environments variables should be set and how. There is not much documentation about this. we probably need to read kdm/lightdm source code to find out.
-
-* ~~Greeter becomes a zombie process  after login~~
 
 * Login animation/transition
 
