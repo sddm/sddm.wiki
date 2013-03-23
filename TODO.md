@@ -16,6 +16,22 @@
 
 * Implement fast user switching
 
+* Get rid of qPrintable, implement something that doesnt leak
+
+* Make power management backend selection a runtime choice (can look into razor-qt, needs to find which dbus service is available)
+
+* Add support for .dmrc files, we need to find/create documentation to properly implement this, we can compile all the info we found under a wiki page
+
+* Check for which environments variables should be set and how. There is not much documentation about this. we probably need to read kdm/lightdm source code to find out.
+
+* Implement theme.conf.user overriding.
+
+* Login animation/transition
+
+* Convert the bug entry for ubuntu to a wiki entry
+
+* Suspend on lid close, should be enabled when upower is enabled, based on the corresponding Dbus signal
+
 * Translations...
   Themes use qsTr() for translatable strings, provides translations in .qm format, in a folder pointed by a Translations entry, translations are in locale format e.g tr_TR.qm for turkish
   We need to provide a way to trigger text reload when locale changes
@@ -23,29 +39,13 @@
 * Make PAM optional needed for slackware users and find out how did they manage to have so little memory footprint (the screenshot showed around 200KB \o/)
   Use /etc/passwd, /etc/shadow to authenticate the user
 
-* Get rid of qPrintable, implement something that doesnt leak
-
-* Make power management backend selection a runtime choice (can look into razor-qt, needs to find which dbus namesapce is available)
-
 * Integrate accounts service, fix/workaround bugs in it, should be enabled for qt5 only. we can use plfiorini's qt addon.
 
 * Think about using plasma package format for themes, brings GHNS, consistency etc. also investigate qmlbundle format for ideas
 
-* Implement theme.conf.user overriding.
-
-* Seperate some classes into a lib (Configuration, {User/Screen/Session/Theme}Models, Messages, etc) with public headers. Make ServerPath, XauthPath, AuthDir etc. compile time options in Constants.h.in.
+* Split some classes into a lib (Configuration, {User/Screen/Session/Theme}Models, Messages, etc) with public headers. Make ServerPath, XauthPath, AuthDir etc. compile time options in Constants.h.in.
 
 * Investigate how to run QtQuick2 in xephyr
-
-* Add support for .dmrc files, we need to find/create documentation to properly implement this, we can compile all the info we found under a wiki page
-
-* Check for which environments variables should be set and how. There is not much documentation about this. we probably need to read kdm/lightdm source code to find out.
-
-* Login animation/transition
-
-* Convert the bug entry for ubuntu to a wiki entry
-
-* Suspend on lid close, should be enabled when upower is enabled, based on the corresponding Dbus signal
 
 * Bodega server integration, there seems to be some work on plasma integration
 
