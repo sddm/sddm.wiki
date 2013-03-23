@@ -14,7 +14,7 @@
 
 * Implement org.freedesktop.DisplayManager (depends on Dbus)
 
-* Implement fast user switching
+* ~~Implement fast user switching~~
 
 * Get rid of qPrintable, implement something that doesnt leak
 
