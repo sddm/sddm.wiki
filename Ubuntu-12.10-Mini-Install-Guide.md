@@ -28,6 +28,6 @@
     --pkgversion=0.1.0-$(date +%Y%m%d)-git --deldoc=yes --fstrans=no 
     --backup=no -y
 
-   // Don't forget to modify "/etc/X11/default-display-manage" with the path of the sddm executable (should be /usr/local/bin/sddm).
-   // Last, backup your "/etc/pam.d/sddm" PAM profile, and copy a lightdm or gdm (non tested with gdm but should also work, since lighdm PAM config is adapted from GDM first) PAM profile. Rename it "sddm". You should end up with gdm or lightdm profiles untouched and one "/etc/pam.d/sddm" file that is a perfect, unaltered copy of your current working display manager.
-   // Save all of your works. Switch to a tty (Ctrl-Alt-Fn where 'n' is 1 to 6). Stop your current display manager service with "sudo service mydisplaymanager stop". Finally, run "sudo sddm". 
+    // Don't forget to modify "/etc/X11/default-display-manage" with the path of the sddm executable (should be /usr/local/bin/sddm).
+    // Last, backup your "/etc/pam.d/sddm" PAM profile, and copy a lightdm or gdm (non tested with gdm but should also work, since lighdm PAM config is adapted from GDM first) PAM profile. Rename it "sddm". You should end up with gdm or lightdm profiles untouched and one "/etc/pam.d/sddm" file that is a perfect, unaltered copy of your current working display manager.
+    // Save all of your works. Switch to a tty (Ctrl-Alt-Fn where 'n' is 1 to 6). Stop your current display manager service with "sudo service mydisplaymanager stop". Finally, run "sudo sddm". 
