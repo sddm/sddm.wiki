@@ -1,18 +1,18 @@
-* ~~User filtering~~ aavci
-    * ~~MinimumUid~~ aavci
-    * ~~MaximumUid~~ aavci
-    * ~~HideUsers~~ aavci
-    * ~~HideShells~~ aavci
+* ~~User filtering~~
+    * ~~MinimumUid~~
+    * ~~MaximumUid~~
+    * ~~HideUsers~~
+    * ~~HideShells~~
 
-* ~~Instead of waitForFinished use finished signal in Authenticator~~ aavci
+* ~~Instead of waitForFinished use finished signal in Authenticator~~
 
-* ~~Greeter becomes a zombie process  after login~~ aavci
+* ~~Greeter becomes a zombie process  after login~~
 
-* ~~Find an unused display automatically~~ aavci
+* ~~Find an unused display automatically~~
 
-* ~~Find an unused virtual terminal automatically~~ aavci
+* ~~Find an unused virtual terminal automatically~~
 
-* Implement org.freedesktop.DisplayManager (depends on Dbus) aavci
+* Implement org.freedesktop.DisplayManager (depends on Dbus) -- **aavci**
 
 * ~~Implement fast user switching~~ aavci
 
@@ -28,7 +28,7 @@
 
 * Login animation/transition
 
-* ~~Convert the bug entry for ubuntu to a wiki entry~~ aavci
+* ~~Convert the bug entry for ubuntu to a wiki entry~~
 
 * Suspend on lid close, should be enabled when upower is enabled, based on the corresponding Dbus signal
 
