@@ -49,8 +49,6 @@
 
 * Maui theme needs a better top panel, icons are not pretty either (a mockup with nice power buttons. http://2.bp.blogspot.com/-Vg8r4E0SWdA/USqdeYRhs6I/AAAAAAAACNI/b_UauHZ-KdM/s1600/more-users-test-sys-buttons-active-logo.png)
 
-* Theme ideas, add ideas and/or 
-
 * Use a custom settings class, because current one looses comments. OTOH, don't want to re-invent the wheel
 
 * Wayland system compositor support
