@@ -28,7 +28,7 @@
 
 * Login animation/transition
 
-* Convert the bug entry for ubuntu to a wiki entry
+* ~~Convert the bug entry for ubuntu to a wiki entry~~
 
 * Suspend on lid close, should be enabled when upower is enabled, based on the corresponding Dbus signal
 
