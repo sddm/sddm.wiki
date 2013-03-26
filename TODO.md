@@ -15,6 +15,26 @@
 * ~~Implement fast user switching~~ -- **aavci**
 
 * Implement org.freedesktop.DisplayManager -- **aavci**
+    * DisplayManager
+        * AddSeat
+        * AddLocalXSeat
+        * SeatAdded
+        * SeatRemoved
+        * SessionAdded
+        * ~~Seats~~
+        * ~~Sessions~~
+    * DisplayManager.Seat
+        * ~~SwitchToGreeter~~
+        * SwitchToUser
+        * SwitchToGuest
+        * Lock
+        * ~~CanSwitch~~
+        * ~~HasGuestAccount~~
+        * ~~Sessions~~
+    * DisplayManager.Session
+        * Lock
+        * ~~Seat~~
+        * ~~UserName~~
 
 * Get rid of qPrintable, implement something that doesnt leak
 
