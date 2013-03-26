@@ -21,6 +21,7 @@
         * SeatAdded
         * SeatRemoved
         * SessionAdded
+        * SesssionRemoved
         * ~~Seats~~
         * ~~Sessions~~
     * DisplayManager.Seat
