@@ -37,8 +37,6 @@
         * ~~Seat~~
         * ~~UserName~~
 
-* Get rid of qPrintable, implement something that doesnt leak
-
 * Make power management backend selection a runtime choice (can look into razor-qt, needs to find which dbus service is available)
 
 * Add support for .dmrc files with the default session, https://help.gnome.org/admin/gdm/2.32
