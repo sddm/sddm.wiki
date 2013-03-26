@@ -12,16 +12,16 @@
 
 * ~~Find an unused virtual terminal automatically~~ -- **aavci**
 
-* Implement org.freedesktop.DisplayManager (depends on Dbus) -- **aavci**
-
 * ~~Implement fast user switching~~ -- **aavci**
+
+* Implement org.freedesktop.DisplayManager -- **aavci**
 
 * Get rid of qPrintable, implement something that doesnt leak
 
 * Make power management backend selection a runtime choice (can look into razor-qt, needs to find which dbus service is available)
 
-* Add support for .dmrc files, we need to find/create documentation to properly implement this, we can compile all the info we found under a wiki page
-
+* Add support for .dmrc files with the default session, we need to find/create documentation to properly implement this, we can compile all the info we found under a wiki page
+ 
 * Check for which environments variables should be set and how. There is not much documentation about this. we probably need to read kdm/lightdm source code to find out.
 
 * Implement theme.conf.user overriding.
@@ -30,7 +30,7 @@
 
 * ~~Convert the bug entry for ubuntu to a wiki entry~~ -- **aavci**, **DistantThunder**
 
-* Suspend on lid close, should be enabled when upower is enabled, based on the corresponding Dbus signal
+* Suspend on lid close. Not needed for SystemD but for everyone else it's really useful. should be implemented using org.freedesktop.UPower.LidIsClosed property changed.
 
 * Translations...
   Themes use qsTr() for translatable strings, provides translations in .qm format, in a folder pointed by a Translations entry, translations are in locale format e.g tr_TR.qm for turkish
@@ -38,8 +38,6 @@
   
 * Make PAM optional needed for slackware users and find out how did they manage to have so little memory footprint (the screenshot showed around 200KB \o/)
   Use /etc/passwd, /etc/shadow to authenticate the user
-
-* Integrate accounts service, fix/workaround bugs in it, should be enabled for qt5 only. we can use plfiorini's qt addon.
 
 * Think about using plasma package format for themes, brings GHNS, consistency etc. also investigate qmlbundle format for ideas
 
@@ -61,7 +59,7 @@
 
 * Remote VNC/RDP support
 
-* Fingerprint reader hardware support (probably with custom pam stacks)
+* Fingerprint reader hardware support with custom pam stack etc.
 
 * Need to register greeter session seperately
 
@@ -94,10 +92,8 @@
 * PAM support for more than login(username, password). Mimicing the whole PAM conversation to/from the greeter makes writing themes a lot more difficult, but it needs doing if you have multiple password prompts. Passive prompts (fingerprint etc) are more difficult. 
   Branch (to be merged) of LightDM-KDE shows a login button rather than a password prompt if the user is in the nopasswd group / doesn't need a password. LightDM supports starting a PAM conversation, and aborting straight away so you can see what prompts are needed. 
 
-* You're missing setting some envs. If you don't set GDMSESSION (for example) you break gnome. Yes it's entirely their fault, but it's still becomes our problem. DESKTOP_SESSION too.
+* ~~You're missing setting some envs. If you don't set GDMSESSION (for example) you break gnome. Yes it's entirely their fault, but it's still becomes our problem. DESKTOP_SESSION too.~~ -- **aavci**
+
+* Integrate accounts service, fix/workaround bugs in it, should be enabled for qt5 only. we can use plfiorini's qt addon.
 
 * AccountsService support. You need the fallback though. In theory this means you don't need the minimumUID and such as you can query accounts service to find out if it's a system account. Based on LightDM bug reports, you still need to filtering in a config file, because some setups are weird.
- 
-* .dmrc files with default session* I assume you're saving it somewhere but not in the 'correct' place.
-
-* Suspend on lid close. Not needed for SystemD but for everyone else it's really useful. 
