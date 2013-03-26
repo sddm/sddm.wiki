@@ -20,7 +20,12 @@
 
 * Make power management backend selection a runtime choice (can look into razor-qt, needs to find which dbus service is available)
 
-* Add support for .dmrc files with the default session, https://help.gnome.org/admin/gdm/2.32/configuration.html.en#userconfig
+* Add support for .dmrc files with the default session, https://help.gnome.org/admin/gdm/2.32
+/configuration.html.en#userconfig
+    * Add preferred session and language properties to user model
+    * Read .dmrc files when creating the user model
+    * Modify themes to respect users preferred session and language
+    * Update .dmrc file upon login
  
 * Check for which environments variables should be set and how. There is not much documentation about this. we probably need to read kdm/lightdm source code to find out.
 
