@@ -1,0 +1,22 @@
+
+* DisplayManager
+    * AddSeat
+    * AddLocalXSeat
+    * SeatAdded
+    * SeatRemoved
+    * SessionAdded
+    * SesssionRemoved
+    * ~~Seats~~
+    * ~~Sessions~~
+* DisplayManager.Seat
+    * ~~SwitchToGreeter~~
+    * SwitchToUser
+    * SwitchToGuest
+    * Lock
+    * ~~CanSwitch~~
+    * ~~HasGuestAccount~~
+    * ~~Sessions~~
+* DisplayManager.Session
+    * Lock
+    * ~~Seat~~
+    * ~~UserName~~
