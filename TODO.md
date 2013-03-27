@@ -37,6 +37,8 @@
         * ~~Seat~~
         * ~~UserName~~
 
+* aseigo: reloading config on startup might be a reasonable idea .. a file watch with automatic reload would be killer, though.
+
 * Make power management backend selection a runtime choice (can look into razor-qt, needs to find which dbus service is available)
 
 * Add support for .dmrc files with the default session, https://help.gnome.org/admin/gdm/2.32
