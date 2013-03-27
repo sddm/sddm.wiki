@@ -1,4 +1,3 @@
-
 * DisplayManager
     * AddSeat
     * AddLocalXSeat
