@@ -1,4 +1,4 @@
-There still unimplemented parts but user switching, session etc are working with KDE master now, so we don't need to implmented rest for now. If needed rest can be implemented.
+There are still unimplemented parts but user switching, session list in krunner etc are working with KDE master now, so we don't need to implement rest yet.
 
 * DisplayManager
     * AddSeat
