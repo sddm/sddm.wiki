@@ -4,7 +4,15 @@
 * Changed signals (single for all or one per each setting)
 
 ###Users/Authentication
+* Authenticator ==> SessionManager singleton, with backends
+    * SessionManager::instance()->authenticate(?)
+    * SessionManager::instace()->startSession(?)
+    * Sessions
+    * Unix (authentication)
+    * ConsoleKit (start/stop session)
+    * PAM (authenticate, start/stop session)
 * ~~Auto Login~~
+* Auto login needs to go through PAM as well
 * ~~Auto Relogin~~
 * AccountsService
 * LDAP
@@ -53,7 +61,6 @@
 * ~~Find an unused virtual terminal automatically~~
 * ~~Fast user switching~~
 * ~~[[org.freedesktop.DisplayManager]]~~
-* Ability to work without PAM (needed for slackware)
 * Create a lib to be used by the daemon, greeter and the config interface
     * Configuration, {User/Screen/Session/Theme}Models, Messages classes
     * Convert ServerPath, XauthPath, AuthDir etc. to compile time settings
