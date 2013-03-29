@@ -22,7 +22,7 @@
     * User model needs to be extended
     * Themes need to be modified
 * XDMCP -- **MartinBriza**
-* Remove VNC/RDP
+* Remote VNC/RDP
 * Guest Login
 
 ###Power Management
