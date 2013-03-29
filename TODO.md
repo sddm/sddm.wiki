@@ -4,10 +4,9 @@
 * Changed signals (single for all or one per each setting)
 
 ###Users/Authentication
-* Authenticator ==> SessionManager singleton, with backends
-    * SessionManager::instance()->authenticate(?)
-    * SessionManager::instace()->startSession(?)
-    * SessionManager::instance()->sessions(Seat *seat = nullptr)
+* Authenticator ==> SessionManager singleton, with backends -- **aavci**
+    * daemonApp->sessionManager()->authenticate(?)
+    * daemonApp->sessionManager()->startSession(?)
     * Unix (authentication)
     * ConsoleKit (start/stop session)
     * PAM (authenticate, start/stop session)
@@ -22,7 +21,7 @@
     * Update on succesfull logins
     * User model needs to be extended
     * Themes need to be modified
-* XDMCP
+* XDMCP -- **MartinBriza**
 * Remove VNC/RDP
 * Guest Login
 
@@ -65,7 +64,7 @@
 * Create a lib to be used by the daemon, greeter and the config interface
     * Configuration, {User/Screen/Session/Theme}Models, Messages classes
     * Convert ServerPath, XauthPath, AuthDir etc. to compile time settings
-* Login1 multi-seat
+* Login1 multi-seat -- **MartinBriza**
 * Wayland system compositor support
 * H/W & Biometrics (fingerprint, usb based authentication)
 * One more release with Qt4, then focus on Qt5 ?
