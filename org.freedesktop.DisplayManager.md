@@ -3,10 +3,10 @@ There are still unimplemented parts but user switching, session list in krunner 
 * DisplayManager
     * AddSeat
     * AddLocalXSeat
-    * SeatAdded
-    * SeatRemoved
-    * SessionAdded
-    * SesssionRemoved
+    * ~~SeatAdded~~
+    * ~~SeatRemoved~~
+    * ~~SessionAdded~~
+    * ~~SesssionRemoved~~
     * ~~Seats~~
     * ~~Sessions~~
 * DisplayManager.Seat
