@@ -28,10 +28,9 @@
 ###Power Management
 * Suspend when lid closed (not needed for systemd)
     * org.freedesktop.UPower.LidIsClosed
-* Create runtime pluggable backends
-    * NullBackend
-    * UPowerBackend
-    * Login1Backend
+* ~~Create runtime pluggable backends~~
+    * ~~UPowerBackend~~
+    * ~~Login1Backend~~
 
 ###Themeing
 * Login animations
