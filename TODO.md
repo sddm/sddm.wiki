@@ -7,9 +7,9 @@
 * Authenticator ==> SessionManager singleton, with backends -- **aavci**
     * daemonApp->sessionManager()->authenticate(?)
     * daemonApp->sessionManager()->startSession(?)
-    * Unix (authentication)
+    * ~~Unix (authentication)~~
     * ConsoleKit (start/stop session)
-    * PAM (authenticate, start/stop session)
+    * ~~PAM (authenticate, start/stop session)~~
     * Utmp (start/stop session)
 * ~~Auto Login~~
 * Auto login needs to go through PAM as well
