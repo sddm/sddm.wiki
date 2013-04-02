@@ -66,8 +66,6 @@
 * Login1 multi-seat -- **MartinBriza**
 * Wayland system compositor support
 * H/W & Biometrics (fingerprint, usb based authentication)
-* One more release with Qt4, then focus on Qt5 ?
-    * Qt4 in a seperate branch with cherry-picked commits?
 * Session hooks (scripts to run pre-x, post-x, pre-session, post-session, logout)
 
 ###Comments
