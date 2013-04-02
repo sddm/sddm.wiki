@@ -4,13 +4,6 @@
 * Changed signals (single for all or one per each setting)
 
 ###Users/Authentication
-* Authenticator ==> SessionManager singleton, with backends -- **aavci**
-    * daemonApp->sessionManager()->authenticate(?)
-    * daemonApp->sessionManager()->startSession(?)
-    * ~~Unix (authentication)~~
-    * ConsoleKit (start/stop session)
-    * ~~PAM (authenticate, start/stop session)~~
-    * Utmp (start/stop session)
 * ~~Auto Login~~
 * ~~Auto login needs to go through PAM as well~~
 * ~~Auto Relogin~~
@@ -24,6 +17,13 @@
 * XDMCP -- **MartinBriza**
 * Remote VNC/RDP
 * Guest Login
+* Authenticator ==> SessionManager singleton, with backends -- **aavci**
+    * daemonApp->sessionManager()->authenticate(?)
+    * daemonApp->sessionManager()->startSession(?)
+    * ~~Unix (authentication)~~
+    * ConsoleKit (start/stop session)
+    * ~~PAM (authenticate, start/stop session)~~
+    * Utmp (start/stop session)
 
 ###Power Management
 * Suspend when lid closed (not needed for systemd)
