@@ -12,7 +12,7 @@
     * ~~PAM (authenticate, start/stop session)~~
     * Utmp (start/stop session)
 * ~~Auto Login~~
-* Auto login needs to go through PAM as well
+* ~~Auto login needs to go through PAM as well~~
 * ~~Auto Relogin~~
 * AccountsService
 * LDAP
