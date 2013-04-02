@@ -44,11 +44,11 @@
 ###Miscellaneous
 * Missing environment variables
     * BROWSER, kdm, lightdm, set by /etc/environment, pam_env ?
-    * MAIL,kdm, lightdm, should be /var/spool/mail, we have /var/mail?
-    * XDG_RUNTIME_DIR, kdm, lightdm
-    * XDG_SESSION_ID, kdm, lightdm
-    * DM_CONTROL, kdm -- not needed ?
-    * XDM_MANAGED, kdm -- not needed ?
+    * ~~MAIL,kdm, lightdm, should be /var/spool/mail, we have /var/mail?~~
+    * ~~XDG_RUNTIME_DIR, kdm, lightdm~~
+    * ~~XDG_SESSION_ID, kdm, lightdm~~
+    * ~~DM_CONTROL, kdm~~ -- only set by kdm, probably not needed.
+    * ~~XDM_MANAGED, kdm~~ -- only set by kdm, probably not needed.
 * ~~User filtering~~
     * ~~MinimumUid~~
     * ~~MaximumUid~~
