@@ -7,8 +7,8 @@
 * ~~Auto Login~~
 * ~~Auto login needs to go through PAM as well~~
 * ~~Auto Relogin~~
-* AccountsService
-* LDAP
+* AccountsService -- Needs Qt5
+* LDAP -- Theoretically should work over PAM, needs to be tested
 * DMRC
     * Contains user's preferred session and language
     * Update on succesfull logins
@@ -36,7 +36,7 @@
 * Login animations
 * theme.conf.user overriding
 * Translations (linguist or gettext)
-* On-screen keyboard (preferably maliit)
+* On-screen keyboard/Maliit -- Needs Qt5
 * Bodega server integration
 * Plasma package format
 * Plasma themeing
@@ -64,7 +64,7 @@
     * Configuration, {User/Screen/Session/Theme}Models, Messages classes
     * Convert ServerPath, XauthPath, AuthDir etc. to compile time settings
 * Login1 multi-seat -- **MartinBriza**
-* Wayland system compositor support
+* Wayland system compositor support -- Needs Qt5
 * H/W & Biometrics (fingerprint, usb based authentication)
 * Session hooks (scripts to run pre-x, post-x, pre-session, post-session, logout)
 
