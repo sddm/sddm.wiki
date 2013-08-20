@@ -69,6 +69,17 @@ Also there is a `lastIndex` property, pointing to the last session the user succ
 For each user the model provides `name`, `realName`, `homeDir` and `icon` properties.
 This model also has a `lastIndex` property holding the index of the last user successfully logged in, and a `lastUser` property containing the name of the last user successfully logged in.
 
+### Keyboard stuff
+**keyboard** object.
+
+**keyboard.numLock** - boolean, numlock state (can be changed).
+
+**keyboard.capsLock** - boolean, capslock state (can be changed).
+
+**keyboard.currentLayout** - integer, id of current layout (can be changed).
+
+**keyboard.layouts** - list model, each element provides properties `shortName` - 2 symbol country code and `longName` - full country name
+
 ## Testing
 
 You can test your themes using `sddm-greeter`. Note that in this mode, actions like shutdown, suspend or login will have no effect.
