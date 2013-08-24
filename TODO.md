@@ -35,7 +35,7 @@
 ###Themeing
 * Login animations
 * theme.conf.user overriding
-* Translations (linguist or gettext)
+* ~~Translations (linguist or gettext)~~
 * On-screen keyboard/Maliit -- Needs Qt5
 * Bodega server integration
 * Plasma package format
