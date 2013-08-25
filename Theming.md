@@ -80,6 +80,10 @@ This model also has a `lastIndex` property holding the index of the last user su
 
 **keyboard.layouts** - list model, each element provides properties `shortName` - 2 symbol country code and `longName` - full country name
 
+## Localization
+
+See [this](https://github.com/sddm/sddm/wiki/Localization)
+
 ## Testing
 
 You can test your themes using `sddm-greeter`. Note that in this mode, actions like shutdown, suspend or login will have no effect.
