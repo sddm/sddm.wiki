@@ -1,7 +1,5 @@
-## Localization
-
-* There is 'TextConstants' component, which provides pretranslated strings. (all default themes use it)
- * You can help us translate it to more languages, see this commit https://github.com/scarpin0/sddm/commit/9ae5d5c5b78745b5abcc3d7e71c972bc7dd34ffb
+* There is [TextConstants](https://github.com/sddm/sddm/blob/master/components/common/TextConstants.qml) component, which provides pretranslated strings. (all default themes use it)
+ * You can help us translate it to more languages, see this [commit](https://github.com/scarpin0/sddm/commit/9ae5d5c5b78745b5abcc3d7e71c972bc7dd34ffb)
 
 * There is support for theme-specific translations:
  * All strings should be wrapped with qsTr()
