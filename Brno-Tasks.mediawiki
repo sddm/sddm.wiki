@@ -13,7 +13,7 @@ This document was created in progress of the pre - KDE PIM Sprint in Brno in Nov
 * plasma-shell?
 * plasma theme
 * UID
-** reported as [Issue 116](https://github.com/sddm/sddm/issues/116)
+** reported as [https://github.com/sddm/sddm/issues/116 Issue 116]
 ** QProcess::setupChildProcess in the Greeter class in Daemon
 
 * KCM + fixes
