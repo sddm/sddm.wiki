@@ -4,6 +4,7 @@ This document was created in progress of the pre - KDE PIM Sprint in Brno in Nov
 * set import path
 * KWindowSystem
 * configuration not only in /etc
+** Also, a better config parser would be really nice
 ** Causes problems with packaging
 
 === SDDM plans ===
