@@ -23,3 +23,8 @@ This document was created in progress of the pre - KDE PIM Sprint in Brno in Nov
 ** kill KDisplayManager::suspend
 
 * X root image
+
+=== Other plans ===
+* Authenticator
+** Fix PAM (fork twice -> separate binary for authentication and executing the session process)
+** There will be a need to have a kcheckpass substitute for KDE applications, extending the functionality of the sddm-auth process could be feasible
