@@ -1,3 +1,5 @@
+I need your input on this so please discuss the following topic with me. The work has already started ( #155 ) but will take a while to finish.
+
 Current state of authentication in SDDM is not sufficient to handle all cases required in a typical desktop setup. This document explains the motivation and way how to fix this.
 
 ### Current state
