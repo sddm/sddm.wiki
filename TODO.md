@@ -64,7 +64,7 @@
     * Configuration, {User/Screen/Session/Theme}Models, Messages classes
     * Convert ServerPath, XauthPath, AuthDir etc. to compile time settings
 * Login1 multi-seat -- **MartinBriza**
-* Wayland system compositor support -- Needs Qt5
+* Wayland system compositor support -- Needs Qt5 **Pier Luigi Fiorini**
 * H/W & Biometrics (fingerprint, usb based authentication)
 * Session hooks (scripts to run pre-x, post-x, pre-session, post-session, logout)
 
