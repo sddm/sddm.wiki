@@ -20,7 +20,7 @@ After successfully building the software, type following to install.
 
 When found, systemd will be used for power management. When systemd is not available build will fallback to using upower. If upower can not be found either, shutdown/reboot/suspend/hibernate actions won't be available. Note that, when systemd found, HaltCommand and RebootCommand config file entries has no effect.
 
-SDDM by default uses Qt4. If you want to use Qt5 instead, simply add `-DUSE_QT5=true` at the end of the cmake line. Qt5 unlocks some additional capabilities for the themes like hardware acceleration, mouse cursors etc. 
+SDDM uses Qt 5. 
 
 Note that SDDM uses certain C++11 features for a modern and clean codebase, therefore needs `gcc >= 4.7` to compile.
 
