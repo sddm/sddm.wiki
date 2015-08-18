@@ -1,6 +1,6 @@
 The SDDM team is proud to announce the release 0.12.0 of SDDM, the Simple Desktop Display Manager.
 
-SDDM is made possible thanks to the collaborative work of the Maui Project, KDE and LXDE, as well as the help and contributions from dozens of other developers.
+SDDM is made possible thanks to the collaborative work of the Hawaii, KDE and LXDE projects, as well as the help and contributions from dozens of other developers.
 
 This release features work-in-progress support for Wayland sessions. Note that while Wayland sessions are recognized and listed, they are not usable yet.
 
