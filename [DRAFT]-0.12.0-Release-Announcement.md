@@ -8,7 +8,7 @@ Release notes:
  * BACKWARDS-INCOMPATIBLE: SDDM now depends on Qt >= 5.3
  * BACKWARDS-INCOMPATIBLE: Display setup script is now killed if it hasn't finished within 30 seconds.
  * LICENSING: The Maldives non-free background has been replaced by a CC-BY-SA alternative
- * WAYLAND: List Wayland sessions on the greeter
+ * WAYLAND: Wayland sessions support
  * CONFIG: New sddm.conf option `XephyrPath` (defaults to /usr/bin/Xephyr)
  * THEMES: Assorted improvements to the default theme
  * BUGFIX: Honor TryExec in Xsession desktop files
