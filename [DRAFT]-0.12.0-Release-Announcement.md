@@ -9,7 +9,8 @@ Release notes:
  * BACKWARDS-INCOMPATIBLE: Display setup script is now killed if it hasn't finished within 30 seconds.
  * LICENSING: The Maldives non-free background has been replaced by a CC-BY-SA alternative
  * WAYLAND: Wayland sessions support
- * CONFIG: New sddm.conf option `XephyrPath` (defaults to /usr/bin/Xephyr)
+ * CONFIG: New sddm.conf option `XephyrPath` (defaults to `/usr/bin/Xephyr`)
+ * CONFIG: new sddm.conf option `ServerArguments` (defaults to `-nolisten tcp`)
  * THEMES: Assorted improvements to the default theme
  * BUGFIX: Honor TryExec in Xsession desktop files
  * BUGFIX: Fix session startup on zsh
@@ -18,9 +19,11 @@ Release notes:
  * BUILD: Allow QT_IMPORTS_DIR to be overridden at compile time
  * BUILD: No longer hardcode min/max UIDs, allow setting UID_MIN and UID_MAX at compile time
  * BUILD: Assorted FreeBSD fixes
- * TRANSLATIONS: Added Arabic, contributed by Safa Alfulaij
- * TRANSLATIONS: Added Hungarian, contributed by @mortein79
- * TRANSLATIONS: Various i18n updates and improvements
+ * BUILD: Fix build warnings with Qt 5.5.
+ * I18N: Added Arabic, contributed by Safa Alfulaij
+ * I18N: Added Hungarian, contributed by @mortein79
+ * I18N: Various i18n updates and improvements
+ * I18N: Full right-to-left languages support.
 
 The list of changes is also available in our CHANGELOG file:
   https://github.com/sddm/sddm/blob/v0.12.0/ChangeLog
