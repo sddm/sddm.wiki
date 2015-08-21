@@ -1,6 +1,9 @@
-The SDDM team is proud to announce the release 0.12.0 of SDDM, the Simple Desktop Display Manager.
+The SDDM team is proud to announce the release 0.12.0 of SDDM,
+the Simple Desktop Display Manager.
 
-SDDM is made possible thanks to the collaborative work of the Hawaii, KDE and LXDE projects, as well as the help and contributions from dozens of other developers.
+SDDM is made possible thanks to the collaborative work of the Hawaii,
+KDE and LXDE projects, as well as the help and contributions from dozens
+of other developers.
 
 This release features working Wayland sessions for the first time, but the
 greeter is still running on Xorg. This means that you will be able to login
