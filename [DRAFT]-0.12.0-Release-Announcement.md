@@ -2,7 +2,10 @@ The SDDM team is proud to announce the release 0.12.0 of SDDM, the Simple Deskto
 
 SDDM is made possible thanks to the collaborative work of the Hawaii, KDE and LXDE projects, as well as the help and contributions from dozens of other developers.
 
-This release features work-in-progress support for Wayland sessions. Note that while Wayland sessions are recognized and listed, they are not usable yet.
+This release features working Wayland sessions for the first time, but the
+greeter is still running on Xorg. This means that you will be able to login
+into a Wayland desktop environment without problems however the greeter screen
+still depends on X11.
 
 Release notes:
  * BACKWARDS-INCOMPATIBLE: SDDM now depends on Qt >= 5.3
