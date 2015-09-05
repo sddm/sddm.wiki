@@ -16,6 +16,7 @@ Release notes:
  * WAYLAND: Wayland sessions support
  * CONFIG: New sddm.conf option `XephyrPath` (defaults to `/usr/bin/Xephyr`)
  * CONFIG: new sddm.conf option `ServerArguments` (defaults to `-nolisten tcp`)
+ * CONFIG: new sddm.config option `DisplayStopCommand` (executes Xstop)
  * THEMES: Assorted improvements to the default theme
  * BUGFIX: Honor TryExec in Xsession desktop files
  * BUGFIX: Fix session startup on zsh
@@ -25,6 +26,7 @@ Release notes:
  * BUILD: No longer hardcode min/max UIDs, allow setting UID_MIN and UID_MAX at compile time
  * BUILD: Assorted FreeBSD fixes
  * BUILD: Fix build warnings with Qt 5.5.
+ * BUILD: Enable QT_NO_CAST_FROM_ASCII
  * I18N: Added Arabic, contributed by Safa Alfulaij
  * I18N: Added Hungarian, contributed by @mortein79
  * I18N: Various i18n updates and improvements
