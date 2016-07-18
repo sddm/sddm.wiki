@@ -19,7 +19,7 @@ We provide a proxy object, called as `sddm` to the themes as a context property.
 
 ### Properties
 
-**hostName:** Holds the name of the host computer.
+**hostname:** Holds the name of the host computer.
 
 **canPowerOff:** true, if we can power off the machine; false, otherwise
 
