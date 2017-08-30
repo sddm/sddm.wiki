@@ -3,8 +3,8 @@
 The SDDM team is proud to announce the release @XYZ@ of SDDM,
 the Simple Desktop Display Manager.
 
-SDDM is made possible thanks to the collaborative work of the Hawaii,
-KDE and LXDE projects, as well as the help and contributions from dozens
+SDDM is made possible thanks to the collaborative work of the [Liri](https://liri.io),
+[KDE](http://www.kde.org) and [LXQt](http://lxqt.org) projects, as well as the help and contributions from dozens
 of other developers.
 
 [INSERT HIGHLIGHTS HERE]
