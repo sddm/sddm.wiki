@@ -14,11 +14,6 @@ a combox etc.
 There are a few sample themes distributed with SDDM.
 They can be used as a starting point for new themes.
 
-SDDM is developed by volunteers for free, any help supporting the project will be welcome,
-please send us your code contributions.  If you can't code, but still feel that a feature
-that is very important to you is not being taken care, you can incentivize the developers
-with an economic contribution on [Bountysource](https://www.bountysource.com/teams/sddm).
-
 ## Licensing
 
 Source code of SDDM is licensed under GNU GPL version 2 or later (at your opinion).
@@ -36,8 +31,6 @@ https://github.com/sddm/sddm/issues
 https://github.com/sddm/sddm/wiki
 
 https://groups.google.com/group/sddm-devel
-
-https://www.bountysource.com/teams/sddm
 
 **sddm** on **irc.freenode.net**
 
