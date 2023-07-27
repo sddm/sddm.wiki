@@ -84,9 +84,32 @@ This model also has a `lastIndex` property holding the index of the last user su
 
 See [this](https://github.com/sddm/sddm/wiki/Localization)
 
+## Theme Configuration
+
+Themes can have a configuration file to allow changing of appearance (e.g. wallpaper path and type) and behaviour (e.g. controls to show). This configuration file is in the theme's directory and by default called `theme.conf`. The filename can be changed by setting `[SddmGreeterTheme] ConfigFile=foobar.ini` in `metadata.desktop`. To change configuration values, create a file next to it with the filename + a `.user` suffix, e.g. `theme.conf.user` and write the desired values into it. This split is such that theme authors, editors and packagers can specify default values and changes performed by users are not lost on upgrades.
+
+Themes can access the configuration values through the `config` object in the global QML namespace.
+
+**config.keys().indexOf(key)** Returns -1 if key is not specified in the configuration file(s).
+
+### Old implicitly typed API
+
+The configuration value is directly accessible as member of the `config` object, e.g. `config.timeout` for `timeout=10`.
+
+It's discouraged to use this API as all values are returned as `string` type, which means that for e.g. `doStuff=false`, `if(config.doStuff)` will be executed and for `timeout=10`, `config.timeout + 1` will be `101`!
+
+### New explicitly typed API (since SDDM 0.20)
+
+**config.boolValue(key)** Returns the value of the setting as boolean, `false` if unset. This uses `QVariant::toBool` internally, so `false`, `0` or an empty string in the configuration file count as `false`, everything else is `true`. Example: `if(config.boolValue("doStuff")) doStuff();`.
+
+**config.intValue(key)** Returns the value of the setting as integer, `0` if unset or conversion fails. This uses `QVariant::toInt` internally. Example: `timeout_plus_one = config.intValue("timeout") + 1;`.
+
+**config.realValue(key)** Returns the value of the setting as real, `0.0` if unset or conversion fails. This uses `QVariant::toReal` internally.
+
+**config.stringValue(key)** Returns the value of the setting as string, an empty string if unset.
+
 ## Testing
 
 You can test your themes using `sddm-greeter`. Note that in this mode, actions like shutdown, suspend or login will have no effect.
 
     sddm-greeter --theme /path/to/you/theme
-
