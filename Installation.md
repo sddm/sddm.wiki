@@ -6,24 +6,22 @@ SDDM depends on PAM for authorization and XCB to communicate with the X server. 
 
 SDDM uses CMake to configure the build and it can be compiled with the typical cmake build process:
 
-`mkdir build`
-
-`cd build`
-
-`cmake .. -DCMAKE_INSTALL_PREFIX=/usr`
-
-`make`
+```sh
+mkdir build
+cd build
+cmake .. -DCMAKE_INSTALL_PREFIX=/usr
+make
+```
 
 After successfully building the software, type following to install.
 
-`sudo make install`
+```
+sudo make install
+```
 
-When found, systemd will be used for power management. When systemd is not available build will fallback to using upower. If upower can not be found either, shutdown/reboot/suspend/hibernate actions won't be available. Note that, when systemd found, HaltCommand and RebootCommand config file entries has no effect.
-
-SDDM uses Qt 5. 
-
-Note that SDDM uses certain C++11 features for a modern and clean codebase, therefore needs `gcc >= 4.7` to compile.
+When found, systemd will be used for power management. When systemd is not available, sddm will fallback to using upower. If upower can not be found either, shutdown/reboot/suspend/hibernate actions won't be available. Note that, when systemd is found, the `HaltCommand` and `RebootCommand` configuration options have no effect.
 
 ## Configuration
 
-After installation you can use `sddm.conf` to configure sddm. Options in the config file are mostly self explanatory, but you can also consult the sample config file, by default named as `sddm.conf.sample`, which contains comments for each invidiual option.
+After installation, sddm can be configured by placing files in `/etc/sddm.conf.d/`.
+Consult the `sddm.conf` man page or the output of `sddm --example-config` for documentation about available options.
